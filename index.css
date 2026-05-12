@@ -1,0 +1,52 @@
+/* =========================================================
+   index.css — Підключення Tailwind CSS + глобальні стилі
+   ========================================================= */
+
+/* Шрифт Inter з Google Fonts — імпорт ПЕРЕД директивами Tailwind */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Три обов'язкові директиви Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Базові стилі */
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Виділення тексту */
+::selection {
+  background-color: #6366f1;
+  color: #fff;
+}
+
+/* Кастомний скролбар — темна тема (за замовчуванням) */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0f172a; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+
+/* Кастомний скролбар — світла тема */
+html:not(.dark) ::-webkit-scrollbar-track { background: #f1f5f9; }
+html:not(.dark) ::-webkit-scrollbar-thumb { background: #cbd5e1; }
+html:not(.dark) ::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+
+/* Плавний перехід теми */
+*, *::before, *::after {
+  transition-property: background-color, border-color, color;
+  transition-duration: 150ms;
+  transition-timing-function: ease;
+}
+
+/* Виключаємо transition для елементів де це шкодить UX */
+.no-transition, .no-transition * {
+  transition: none !important;
+}
+

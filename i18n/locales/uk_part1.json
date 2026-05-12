@@ -1,0 +1,36 @@
+{
+  "common": {
+    "loading": "Завантаження...",
+    "error": "Помилка",
+    "retry": "Спробувати знову",
+    "save": "Зберегти",
+    "cancel": "Скасувати",
+    "close": "Закрити",
+    "update": "↻ Оновити",
+    "logout": "Вихід",
+    "login": "Вхід",
+    "signup": "Реєстрація",
+    "profile": "Профіль",
+    "darkMode": "Нічний режим",
+    "lightMode": "Денний режим",
+    "saving": "Збереження...",
+    "updatingPrices": "Оновлення цін...",
+    "operations": "операцій"
+  },
+  "nav": {
+    "home": "Головна",
+    "market": "Ринок",
+    "marketOverview": "Аналітика ринку",
+    "portfolio": "Портфель",
+    "analytics": "Аналітика портфеля",
+    "assets": "Мої активи",
+    "history": "Історія",
+    "profile": "Профіль",
+    "about": "Про платформу",
+    "help": "Допомога",
+    "navigation": "Навігація",
+    "portfolioGroup": "Портфель",
+    "account": "Акаунт",
+    "other": "Інше"
+  }
+}
